@@ -1,0 +1,10 @@
+Student_ID,Job_ID,Skill_Gap
+ABC College,Infosys,0
+ABC College,Amazon,1
+ABC College,Wipro,1
+XYZ College,Infosys,1
+XYZ College,Amazon,0
+XYZ College,Wipro,1
+ABC College,Infosys,1
+ABC College,Amazon,1
+ABC College,Wipro,0
